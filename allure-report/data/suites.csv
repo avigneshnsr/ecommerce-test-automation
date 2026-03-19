@@ -1,0 +1,22 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Test login with valid credentials","6082","test_login_valid_credentials","tests","2026-03-19","failed","2026-03-19","TestLogin","test_login","",""
+"Test login with valid credentials using POM","15124","test_login_valid","tests","2026-03-19","failed","2026-03-19","TestLoginPOM","test_login_pom","",""
+"
+Test
+login
+with multiple sets of data","26977","test_login_multiple_data[valid@test.com-ValidPass123-fail]","tests","2026-03-19","passed","2026-03-19","TestLoginDDT","test_login_ddt","",""
+"
+Test
+login
+with multiple sets of data","26548","test_login_multiple_data[invalid@test.com-WrongPass-fail]","tests","2026-03-19","passed","2026-03-19","TestLoginDDT","test_login_ddt","",""
+"Test adding product to cart","41","test_add_product_to_cart","tests","2026-03-19","broken","2026-03-19","TestCart","test_cart","",""
+"Test adding product to cart using POM","10179","test_add_to_cart","tests","2026-03-19","broken","2026-03-19","TestCartPOM","test_cart_pom","",""
+"Test removing product from cart","37","test_remove_product_from_cart","tests","2026-03-19","broken","2026-03-19","TestCart","test_cart","",""
+"Test removing product from cart using POM","10208","test_remove_from_cart","tests","2026-03-19","broken","2026-03-19","TestCartPOM","test_cart_pom","",""
+"Test login with invalid credentials using POM","16764","test_login_invalid","tests","2026-03-19","failed","2026-03-19","TestLoginPOM","test_login_pom","",""
+"Test login with empty credentials","4884","test_login_empty_credentials","tests","2026-03-19","passed","2026-03-19","TestLogin","test_login","",""
+"Test login with invalid credentials","5321","test_login_invalid_credentials","tests","2026-03-19","failed","2026-03-19","TestLogin","test_login","",""
+"
+Test
+login
+with multiple sets of data","25720","test_login_multiple_data[test@test.com--fail]","tests","2026-03-19","passed","2026-03-19","TestLoginDDT","test_login_ddt","",""

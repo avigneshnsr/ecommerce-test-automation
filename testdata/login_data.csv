@@ -1,0 +1,4 @@
+email,password,expected_result
+valid@test.com,ValidPass123,fail
+invalid@test.com,WrongPass,fail
+test@test.com,,fail
